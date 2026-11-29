@@ -1392,4 +1392,8 @@ function removerBotaoLogout() {
     if (botao) {
         botao.remove();
     }
+    
+    if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+}
 }
